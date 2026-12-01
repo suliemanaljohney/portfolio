@@ -9,8 +9,8 @@ import Footer from "@/components/footer"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Sulieman Aljohney | Senior Backend Developer",
-  description: "Portfolio website of Sulieman Aljohney, Senior Backend Developer",
+  title: "Sulieman Aljohney | Telecom Core Engineer & Backend Developer",
+  description: "Portfolio of Sulieman Aljohney, telecom core engineer and .NET backend developer",
     generator: 'v0.dev'
 }
 

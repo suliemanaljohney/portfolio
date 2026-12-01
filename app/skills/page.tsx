@@ -8,18 +8,20 @@ import AnimatedBackground from "@/components/animated-background"
 
 export default function SkillsPage() {
   const hardSkills = [
-    { name: "ASP.NET", level: 95 },
-    { name: "Laravel", level: 85 },
+    { name: "C# / .NET Core / ASP.NET", level: 95 },
+    { name: "RESTful APIs & Microservices", level: 95 },
     { name: "Microsoft SQL Server", level: 85 },
-    { name: "PostgreSQL", level: 90 },
-    { name: "RESTful APIs", level: 95 },
-    { name: "GraphQL", level: 80 },
+    { name: "Open5GS / 5G Core", level: 75 },
+    { name: "srsRAN", level: 70 },
+    { name: "TETRA / MCX (MCPTT) Interworking", level: 70 },
     { name: "Docker", level: 85 },
     { name: "Kubernetes", level: 75 },
-    { name: "AWS", level: 80 },
-    { name: "CI/CD", level: 85 },
-    { name: "javaScript", level: 90 },
-    { name: "Python", level: 75 },
+    { name: "AWS / Azure", level: 80 },
+    { name: "CI/CD (GitHub Actions, Jenkins)", level: 85 },
+    { name: "Java / Spring Boot", level: 75 },
+    { name: "Python / Flask", level: 75 },
+    { name: "Prometheus / Grafana", level: 75 },
+    { name: "TensorFlow / PyTorch", level: 70 },
   ]
 
   const softSkills = [

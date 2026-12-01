@@ -6,7 +6,7 @@ import Link from "next/link"
 import { motion } from "framer-motion"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
-import { ArrowRight, ChevronDown, Code, Database, Server, Zap, Globe, Shield } from "lucide-react"
+import { ArrowRight, ChevronDown, Code, Database, Server, Zap, RadioTower, Network } from "lucide-react"
 import AnimatedBackground from "@/components/animated-background"
 
 export default function Home() {
@@ -17,12 +17,12 @@ export default function Home() {
   }
 
   const features = [
-    { icon: <Server className="h-6 w-6" />, title: "Backend Development", color: "text-blue-500" },
-    { icon: <Database className="h-6 w-6" />, title: "Database Design", color: "text-green-500" },
-    { icon: <Code className="h-6 w-6" />, title: "API Development", color: "text-purple-500" },
-    { icon: <Shield className="h-6 w-6" />, title: "Security", color: "text-red-500" },
-    { icon: <Zap className="h-6 w-6" />, title: "Performance", color: "text-yellow-500" },
-    { icon: <Globe className="h-6 w-6" />, title: "Scalability", color: "text-indigo-500" },
+    { icon: <RadioTower className="h-6 w-6" />, title: "5G Core & RAN", color: "text-blue-500" },
+    { icon: <Network className="h-6 w-6" />, title: "TETRA-MCX Interworking", color: "text-red-500" },
+    { icon: <Server className="h-6 w-6" />, title: "Backend Development", color: "text-green-500" },
+    { icon: <Code className="h-6 w-6" />, title: "APIs & Microservices", color: "text-purple-500" },
+    { icon: <Database className="h-6 w-6" />, title: "Databases", color: "text-yellow-500" },
+    { icon: <Zap className="h-6 w-6" />, title: "DevOps & CI/CD", color: "text-indigo-500" },
   ]
 
   return (
@@ -51,8 +51,8 @@ export default function Home() {
                   <span className="gradient-text">Sulieman Aljohney</span>
                 </h1>
                 <p className="text-xl text-muted-foreground">
-                  <span className="text-primary font-semibold">ASP.Net Senior Backend Developer</span> passionate about building
-                  robust, scalable systems
+                  <span className="text-primary font-semibold">Telecom Core Engineer &amp; .NET Backend Developer</span>. I work
+                  on 5G and mission-critical networks, and I've been writing backend software for about ten years
                 </p>
               </div>
               <div className="flex flex-col sm:flex-row gap-3">
@@ -116,7 +116,7 @@ export default function Home() {
           >
             <h2 className="text-3xl font-bold mb-4">What I Do</h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">
-              Specializing in backend development with expertise across multiple technologies and frameworks
+              Telecom core networks on one side, backend software and DevOps on the other
             </p>
           </motion.div>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
@@ -162,15 +162,14 @@ export default function Home() {
                   Motivation
                 </h2>
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  My passion for backend development stems from a deep fascination with building robust, scalable
-                  systems that power modern applications. I believe that a strong foundation is essential for any
-                  successful digital product, and I take pride in creating that foundation through clean code, efficient
-                  algorithms, and thoughtful architecture.
+                  I studied telecommunications, then spent most of my career writing backend code. Now I get to do
+                  both. At Smart Route I work on the core network team, connecting TETRA radios to MCX and building a
+                  5G standalone setup with Open5GS and srsRAN.
                 </p>
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  Every day, I strive to learn something new and push the boundaries of what's possible in backend
-                  development. My goal is to create solutions that not only meet the immediate needs of users but are
-                  also maintainable and adaptable for the future.
+                  What I enjoy most is the point where the network and the software meet: getting two systems that
+                  were never meant to talk to actually talk, and keeping things simple enough that the next person can
+                  understand what I built.
                 </p>
               </CardContent>
             </Card>

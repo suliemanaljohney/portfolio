@@ -9,38 +9,38 @@ export default function AboutPage() {
   const journeyData = [
     {
       year: "2014",
-      title: "First Steps",
+      title: "Telecom Engineering at HIAST",
       description:
-        "Started learning web development with HTML, CSS, and JavaScript. Built my first static website for a local business.",
+        "Started my Bachelor's in Telecommunications Engineering at HIAST, and started writing code on the side.",
     },
     {
-      year: "2016",
-      title: "Backend Focus",
+      year: "2015",
+      title: "First Job at Flora",
       description:
-        "Discovered my passion for backend development. Started working with PHP and ASP.NET to build RESTful APIs.",
+        "Joined Flora as a technical trainee and grew into a junior, then mid-level backend developer working on their ERP system.",
     },
     {
       year: "2018",
-      title: "Professional Growth",
+      title: "Team Leader at IT Land",
       description:
-        "Joined a tech startup as a junior backend developer. Worked on scaling services and improving database performance.",
-    },
-    {
-      year: "2020",
-      title: "Leadership Role",
-      description: "Promoted to lead backend developer. Mentored junior developers and architected new microservices.",
+        "Led backend work on 12+ projects for startups and small businesses in e-commerce, logistics and fintech.",
     },
     {
       year: "2022",
-      title: "Senior Position",
+      title: "Master's and Freelancing",
       description:
-        "Became a senior backend developer at IT LAND  company. Leading critical infrastructure projects and implementing best practices.",
+        "Went back to HIAST for a Master's in Telecommunications Engineering while freelancing, mostly for Iraqi Drilling Company.",
+    },
+    {
+      year: "2024",
+      title: "Senior Backend Developer at Meta",
+      description: "Led the backend of a POS system used by 500+ retail locations and managed a team of 5.",
     },
     {
       year: "Present",
-      title: "Continuous Learning",
+      title: "Core Network Engineer at Smart Route",
       description:
-        "Constantly expanding my knowledge in cloud technologies, serverless architectures, and performance optimization.",
+        "Back to telecom: TETRA-MCX interworking and a 5G standalone network with Open5GS and srsRAN.",
     },
   ]
 
@@ -55,7 +55,7 @@ export default function AboutPage() {
           className="max-w-3xl mx-auto text-center mb-12"
         >
           <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl">About Me</h1>
-          <p className="mt-4 text-xl text-muted-foreground">My journey in web development and beyond</p>
+          <p className="mt-4 text-xl text-muted-foreground">From telecom to backend and back again</p>
         </motion.div>
 
         <div className="max-w-4xl mx-auto">
@@ -69,25 +69,25 @@ export default function AboutPage() {
               <CardContent className="p-0 space-y-4">
                 <h2 className="text-2xl font-bold">Who I Am</h2>
                 <p className="text-muted-foreground">
-                  I am Sulieman Aljohney, a passionate Senior ASP.Net Backend Developer with over 5 years of experience in
-                  building robust, scalable web applications. My expertise lies in designing efficient backend systems,
-                  optimizing database performance, and implementing secure API architectures.
+                  I'm Sulieman Aljohney, a telecom engineer from Damascus who spent most of his career as a backend
+                  developer. I have a Bachelor's and a Master's in Telecommunications Engineering from HIAST and about
+                  ten years of work behind me, mostly in .NET, with Docker, Kubernetes and CI/CD along the way.
                 </p>
                 <p className="text-muted-foreground">
-                  Throughout my career, I've worked with various technologies and frameworks, always striving to stay at
-                  the cutting edge of backend development. I believe in writing clean, maintainable code and following
-                  best practices to create solutions that stand the test of time.
+                  Right now I'm a core network engineer at Smart Route. I work on the interworking between TETRA and
+                  MCX, and on a 5G standalone network built with Open5GS and srsRAN. Before that I led the backend of a
+                  POS platform at Meta in Dubai, and ran a backend team at IT Land for four years.
                 </p>
                 <p className="text-muted-foreground">
-                  When I'm not coding, I enjoy contributing to open-source projects, mentoring junior developers, and
-                  exploring new technologies that can enhance my skill set.
+                  Outside work I play chess, read a lot, contribute to open source, and keep up with AI research. My
+                  Master's thesis was on using deep learning for modulation classification, so that interest stuck.
                 </p>
               </CardContent>
             </Card>
           </motion.div>
 
           <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.5, delay: 0.4 }}>
-            <h2 className="text-2xl font-bold mb-8 text-center">My Journey with Web Development</h2>
+            <h2 className="text-2xl font-bold mb-8 text-center">My Journey</h2>
             <div className="relative">
               {/* Timeline line */}
               <div className="absolute left-0 md:left-1/2 transform md:-translate-x-1/2 h-full w-1 bg-border" />

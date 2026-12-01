@@ -156,13 +156,13 @@ export default function ContactPage() {
                 <div className="space-y-3">
                   <div className="flex items-center gap-3">
                     <Mail className="h-5 w-5 text-primary" />
-                    <Link href="mailto:suliemanaljohney@gmail.com" className="hover:underline">
-                      suliemanaljohney@gmail.com
+                    <Link href="mailto:saljohney@gmail.com" className="hover:underline">
+                      saljohney@gmail.com
                     </Link>
                   </div>
                   <div className="flex items-center gap-3">
                     <Phone className="h-5 w-5 text-primary" />
-                    <Link href="tel:+1234567890" className="hover:underline">
+                    <Link href="tel:+963937390623" className="hover:underline">
                       +963 937390623
                     </Link>
                   </div>
@@ -185,13 +185,13 @@ export default function ContactPage() {
                     </Link>
                   </Button>
                   <Button variant="outline" size="icon" asChild>
-                    <Link href="linkedin.com/in/sleman-aljohney-279596217" target="_blank" rel="noopener noreferrer">
+                    <Link href="https://www.linkedin.com/in/sleman-aljohney-279596217" target="_blank" rel="noopener noreferrer">
                       <Linkedin className="h-5 w-5" />
                       <span className="sr-only">LinkedIn</span>
                     </Link>
                   </Button>
                   <Button variant="outline" size="icon" asChild>
-                    <Link href="mailto:suliemanaljohney@gmail.com">
+                    <Link href="mailto:saljohney@gmail.com">
                       <Mail className="h-5 w-5" />
                       <span className="sr-only">Email</span>
                     </Link>
