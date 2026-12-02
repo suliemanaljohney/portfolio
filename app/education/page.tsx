@@ -10,7 +10,7 @@ export default function EducationPage() {
   const educationData = [
     {
       degree: "Master's Degree",
-      field: "Communications",
+      field: "Telecommunications Engineering",
       institution: "Higher Institute for Applied Sciences and Technology(Hiast)",
       year: "2022 - 2024",
       description:
@@ -20,12 +20,12 @@ export default function EducationPage() {
     },
     {
       degree: "Bachelor's Degree",
-      field: "Communications",
+      field: "Telecommunications Engineering",
       institution: "Higher Institute for Applied Sciences and Technology(Hiast)",
       year: "2014 - 2019",
       description:
         "Performance Evaluation of TCP Congestion Control Algorithms",
-      achievements: ["Devlop network Simulation models in Opnet"],
+      achievements: ["Built network simulation models in OPNET"],
       color: "from-green-500 to-teal-600",
     },
   ]

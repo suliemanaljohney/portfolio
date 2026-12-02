@@ -13,7 +13,7 @@ export default function Footer() {
           </div>
           <div className="flex items-center space-x-4">
             <Link
-              href="https://github.com/"
+              href="https://github.com/suliemanaljohney"
               target="_blank"
               rel="noopener noreferrer"
               className="text-muted-foreground hover:text-primary transition-colors"
@@ -22,7 +22,7 @@ export default function Footer() {
               <span className="sr-only">GitHub</span>
             </Link>
             <Link
-              href="https://linkedin.com/"
+              href="https://www.linkedin.com/in/sleman-aljohney-279596217"
               target="_blank"
               rel="noopener noreferrer"
               className="text-muted-foreground hover:text-primary transition-colors"
@@ -31,7 +31,7 @@ export default function Footer() {
               <span className="sr-only">LinkedIn</span>
             </Link>
             <Link
-              href="mailto:sulieman@example.com"
+              href="mailto:saljohney@gmail.com"
               className="text-muted-foreground hover:text-primary transition-colors"
             >
               <Mail className="h-5 w-5" />
